@@ -43,7 +43,6 @@ I'm a student at Normandale Community College and am currently on the Computer S
   <br>
   <strong>CompTIA Network+</strong>
   <br>
-  <em>In Progress</em>
 </p>
 
 <h2 align="center">🌍 Languages</h2>
