@@ -16,7 +16,7 @@ I'm a student at Normandale Community College and am currently on the Computer S
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,linux,python,c,kali,git,github,bash,qt,ubuntu" />
+    <img src="https://skillicons.dev/icons?i=vscode,linux,python,c,kali,git,github,bash,qt,ubuntu,docker" />
   </a>
 </p>
 
@@ -35,6 +35,7 @@ I'm a student at Normandale Community College and am currently on the Computer S
   <img src="https://img.shields.io/badge/-VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
   <img src="https://img.shields.io/badge/-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 <h2 align="center">🎯 Certifications</h2>
