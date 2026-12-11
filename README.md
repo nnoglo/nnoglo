@@ -68,7 +68,7 @@ I'm a student at Normandale Community College and am currently on the Computer S
       <strong>GitHub</strong>
     </td>
     <td align="center">
-      <a href="https://www.linkedin.com/in/nelson-noglo-3ba23b376/">
+      <a href="https://www.linkedin.com/in/nnoglo/">
         <img src="https://skillicons.dev/icons?i=linkedin" width="70" alt="LinkedIn" />
       </a>
       <br>
